@@ -1,0 +1,51 @@
+[
+  {
+    "concurrency": 1,
+    "n_requests": 50,
+    "throughput": 4.1785,
+    "latency_avg": 0.2344,
+    "latency_p50": 0.1438,
+    "latency_p95": 0.339,
+    "latency_p99": 0.6154,
+    "accuracy": 76.0
+  },
+  {
+    "concurrency": 2,
+    "n_requests": 50,
+    "throughput": 4.2166,
+    "latency_avg": 0.4286,
+    "latency_p50": 0.2882,
+    "latency_p95": 0.6811,
+    "latency_p99": 0.7564,
+    "accuracy": 76.0
+  },
+  {
+    "concurrency": 4,
+    "n_requests": 50,
+    "throughput": 4.0165,
+    "latency_avg": 0.8623,
+    "latency_p50": 0.5987,
+    "latency_p95": 1.3796,
+    "latency_p99": 1.3859,
+    "accuracy": 76.0
+  },
+  {
+    "concurrency": 8,
+    "n_requests": 50,
+    "throughput": 2.9036,
+    "latency_avg": 2.39,
+    "latency_p50": 1.669,
+    "latency_p95": 3.687,
+    "latency_p99": 3.7045,
+    "accuracy": 76.0
+  },
+  {
+    "concurrency": 16,
+    "throughput": 2.9978,
+    "latency_avg": 4.4218,
+    "latency_p50": 3.0786,
+    "latency_p95": 6.9717,
+    "latency_p99": 6.9928,
+    "accuracy": 76.0
+  }
+]
